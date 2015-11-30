@@ -1,5 +1,6 @@
 
-Nom de la fonctionnalité || Pourcentage progréssion
+|| Nom de la fonctionnalité || Pourcentage progréssion
+
 Interpréteur ligne de commande | 60%
 Interpréteur MD | 80%
 Interpreteur EAST | 0%
