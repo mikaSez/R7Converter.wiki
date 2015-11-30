@@ -1,6 +1,6 @@
 <style>
    
-   tr > *:nth:last-child{
+   tr {
 color: green;
     text-align:center;
 }
