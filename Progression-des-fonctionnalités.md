@@ -1,7 +1,6 @@
 
-|| Nom de la fonctionnalité || Pourcentage progréssion
-
-Interpréteur ligne de commande | 60%
+| Nom de la fonctionnalité | Pourcentage progréssion |
+|Interpréteur ligne de commande | 60%|
 Interpréteur MD | 80%
 Interpreteur EAST | 0%
 Interpreteur Reveal.JS | 0%
