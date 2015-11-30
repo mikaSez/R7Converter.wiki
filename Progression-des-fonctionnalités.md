@@ -1,4 +1,8 @@
-
+<style>
+   tr > *:nth:last-child{
+    text-align:center;
+}
+</style>
 <table> 
 <tr><th> Nom de la fonctionnalité </th><th> Pourcentage progréssion </th> </tr>
 <tr><td>Interpréteur ligne de commande </td><td> 60% </td> </tr>
