@@ -22,3 +22,8 @@ La sortie d’une conversion doit être la plus inclusive possible.
 * But : Création de slideshow dynamique en XML.
 * Support des autres logiciels : None. 
 * L’intégration avec markdown est possible si on inclue le pré-processeur de Markdown après la compilation en HTML. 
+
+
+## Technologies utilisées
+
+Python3.3, BS4 (html5lib, l-Xml), Templet. 
