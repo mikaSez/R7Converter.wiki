@@ -8,7 +8,8 @@
 3. Les titres.
 
 ### Styles gérés
-Pas de style géré
+1. Les styles globaux pages; 
+2. Styles couleur texte. 
 
 ### Animations
 Transitions globales entre les slides (1 animation).
@@ -16,5 +17,9 @@ Animations liste non gérées
 
 ### Eléments disponibles 
 * Listes (multi-niveau) ;
-* Paragraphes. 
+* Paragraphes;
+* Emphases ;
+* Multi-colonnes ; 
+* Liens ; 
+* Elements HTML. 
 
