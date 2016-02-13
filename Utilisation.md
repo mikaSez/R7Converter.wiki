@@ -10,6 +10,8 @@ La conversion tente de garder un maximum des détails de la présentation d'orig
 La conversion englobe les styles suivants : 
 * Couleur du fond ;
 * Type de la police;
+* Couleur des titre;
+* Couleur des liens;
 * Couleur du texte.
 
 
@@ -20,6 +22,7 @@ La conversion englobe les éléments suivants :
 * Multi-colonnes;
 * Emphases ; 
 * Liens internes ; 
+* Listes de définitions ;
 * Liens externes. 
 
 ### Plus de la conversion 
@@ -57,6 +60,7 @@ Choisir le fichier XML à convertir.
 ##### Choose exit directory
 Choisir le nom du fichier de sortie. Par défaut le même que l'emplacement du fichier XML. 
 
-
-
+##### Disable custom styles 
+Le style beige de Reveal sera utilisé à la place des styles spécifiés dans EAST. 
+Il n'est possible d'utiliser les autres styles par défaut de Reveal qu'en les spécifiant à la main dans le fichier HTML généré.
 
